@@ -1,26 +1,26 @@
 class Rightstamp < Formula
   desc "Lightweight, IDE-agnostic CLI for managing git-backed copyright headers"
   homepage "https://github.com/itergen-systems/Rightstamp"
-  version "0.2.3"
+  version "0.2.4"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/itergen-systems/Rightstamp/releases/download/v0.2.3/rightstamp-0.2.3-macos-arm64.tar.gz"
-      sha256 "63435a446c5e7271a750e477bf962b6b7d8ad9481bfefde9cce04a944ab01d4c"
+      url "https://github.com/itergen-systems/Rightstamp/releases/download/v0.2.4/rightstamp-0.2.4-macos-arm64.tar.gz"
+      sha256 "7c591d053a3b620cec6d4c2deaaff6804859a40daa0028399b03b686969837f6"
     else
-      url "https://github.com/itergen-systems/Rightstamp/releases/download/v0.2.3/rightstamp-0.2.3-macos-x86_64.tar.gz"
-      sha256 "241ae5eea972f82f0a0b6e9a1df34e037700a6927cecd69513e3b703cc1b6142"
+      url "https://github.com/itergen-systems/Rightstamp/releases/download/v0.2.4/rightstamp-0.2.4-macos-x86_64.tar.gz"
+      sha256 "3ea557ea7ae757c1dc6ebcb6446a4c3eeb214bb46b97e785e355d5a8ca106f1a"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/itergen-systems/Rightstamp/releases/download/v0.2.3/rightstamp-0.2.3-linux-aarch64.tar.gz"
-      sha256 "ac49ef9efb98e1ffc6a03fb2083ce6445217372f91e9dc7d0eabe738d9d77a7e"
+      url "https://github.com/itergen-systems/Rightstamp/releases/download/v0.2.4/rightstamp-0.2.4-linux-aarch64.tar.gz"
+      sha256 "092eac5a546e4a05f6ecd6917bcfa8e4ae2a78c1e52a4551c9256e617ea3068a"
     else
-      url "https://github.com/itergen-systems/Rightstamp/releases/download/v0.2.3/rightstamp-0.2.3-linux-x86_64.tar.gz"
-      sha256 "084a7bc6a642c3de4e7e1407b6cde42859d51cd3caf71871f78e2afdf61e787f"
+      url "https://github.com/itergen-systems/Rightstamp/releases/download/v0.2.4/rightstamp-0.2.4-linux-x86_64.tar.gz"
+      sha256 "a58bec31d37fa2e2c1eb40b5482e9d659e120ba02a29bd17f82d6ac250e42992"
     end
   end
 
